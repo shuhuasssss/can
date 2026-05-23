@@ -1,0 +1,6 @@
+# Keil MDK user-specific
+MDK-ARM/*.uvguix.*
+
+# Build outputs
+MDK-ARM/*/RTE/
+*.o
